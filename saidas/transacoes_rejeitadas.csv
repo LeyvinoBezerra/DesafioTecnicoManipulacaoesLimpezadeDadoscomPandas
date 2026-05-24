@@ -1,0 +1,4 @@
+﻿id_transacao,data,ano,mes,dia,descricao,tipo_descricao,valor,tipo_movimento,categoria,status,conta,data_original,descricao_original,valor_original,problema_data,problema_valor,registro_valido,duplicado_negocio
+TXN006,2024-01-08,2024,1,8,Gym Membership,Health,,Entrada,Health,Pending,ACC-01,2024-01-08,Gym Membership - Health,,False,True,False,False
+TXN007,2024-01-08,2024,1,8,Gym Membership,Health,,Entrada,Health,Pending,ACC-01,2024-01-08,Gym Membership - Health,,False,True,False,True
+TXN018,,,,,"""Unknown Transaction""",,,Entrada,Unknown,Pending,ACC-03,,"""Unknown Transaction""",-,True,True,False,False
